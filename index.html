@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Image Gallery</h2>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Nature</a>
+        <a href="#">Cars</a>
+        <a href="#">Animals</a>
+        <a href="#">Food</a>
+    </nav>
+</header>
+
+<h1>Responsive Image Gallery</h1>
+
+<div class="buttons">
+
+<button onclick="filterSelection('all')">All</button>
+
+<button onclick="filterSelection('nature')">Nature</button>
+
+<button onclick="filterSelection('cars')">Cars</button>
+
+<button onclick="filterSelection('animals')">Animals</button>
+
+<button onclick="filterSelection('food')">Food</button>
+
+</div>
+
+<div class="gallery">
+
+<div class="image nature">
+<img src="nature 1.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image nature">
+<img src="nature2.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image nature">
+<img src="nature3.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image nature">
+<img src="nature4.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image cars">
+<img src="car1.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image cars">
+<img src="car 2.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image cars">
+<img src="car 3.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image cars">
+<img src=" car4.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image animals">
+<img src="a1.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image animals">
+<img src="a2.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image animals">
+<img src="a3.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image animals">
+<img src="a4.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image food">
+<img src="f1.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image food">
+<img src="f2.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image food">
+<img src="f3.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image food">
+<img src="f4.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image nature">
+<img src="nature5.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image cars">
+<img src="car 5.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image animals">
+<img src="a5.jpg" onclick="openImage(this.src)">
+</div>
+
+<div class="image food">
+<img src="f5.jpg" onclick="openImage(this.src)">
+</div>
+
+</div>
+
+<div id="lightbox">
+
+<span onclick="closeImage()">X</span>
+
+<button id="prev">Previous</button>
+
+<img id="bigImage">
+
+<button id="next">Next</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
